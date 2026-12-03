@@ -1,0 +1,9 @@
+/* Paleta da Eliane: azul-marinho, amarelo e rosa das artes */
+:root {
+  --brand: #27477f; --brand-strong: #1f3a69; --brand-deep: #172c50; --gold: #fbe3a2; --accent: #f0b43c; --wine: #0f1e38; --wine-deep: #0a1428;
+  --bg-1: #fbfaf6; --bg-2: #f6f1e6; --bg-3: #ece3cf; --bg-4: #1f3a69; --bg-5: #1b3460; --bg-6: #172c50; --bg-7: #11213e;
+  --text: #1c2233; --text-muted: #4f566a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3e6c6; --line: #ece6d8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
